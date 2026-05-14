@@ -82,7 +82,7 @@ public class Fire extends OpMode {
 
                 // FÓRMULA CORREGIDA: Ajustada para que el cambio sea más notorio
                 // Si estás a 60 pulgadas, la potencia será 1.0. Si estás a 30, será 0.5.
-                potenciaCalculada = Range.clip(distancia / 60.0, 0.25, 1.0);
+                potenciaCalculada = Range.clip(distancia / 60.0, 0.25, 0.8  );
 
                 telemetry.addData(">> OBJETIVO", "DETECTADO");
                 telemetry.addData(">> DISTANCIA", "%.2f in", distancia);
